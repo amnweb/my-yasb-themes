@@ -1,0 +1,1 @@
+Hosted files and assets for my themes, available on GitHub at [YASB Themes](https://github.com/amnweb/yasb-themes)
